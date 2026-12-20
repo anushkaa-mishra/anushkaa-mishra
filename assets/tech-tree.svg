@@ -1,0 +1,379 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220" />
+      <stop offset="50%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#081326" />
+    </linearGradient>
+
+    <linearGradient id="rootGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0078D4" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+
+    <linearGradient id="lineBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0078D4" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="linePurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0078D4" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.75" />
+    </linearGradient>
+
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <style>
+      .root-title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 1.4px;
+        fill: #FFFFFF;
+      }
+      .root-sub {
+        font-family: "JetBrains Mono", Consolas, monospace;
+        font-size: 9.5px;
+        font-weight: 500;
+        letter-spacing: 0.8px;
+        fill: #E0F2FE;
+      }
+      .cat-text {
+        font-family: "JetBrains Mono", Consolas, monospace;
+        font-size: 10.5px;
+        font-weight: 700;
+        letter-spacing: 0.6px;
+        fill: #E2E8F0;
+      }
+      .tool-text {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        fill: #F1F5F9;
+      }
+      .dash-flow {
+        stroke-dasharray: 6 6;
+        animation: flow 1.8s linear infinite;
+      }
+      .dash-flow-rev {
+        stroke-dasharray: 6 6;
+        animation: flowRev 1.8s linear infinite;
+      }
+      @keyframes flow {
+        from { stroke-dashoffset: 24; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes flowRev {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: 24; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="4" y="4" width="912" height="432" rx="16" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.2" />
+
+  <!-- Subtle Grid Dots -->
+  <g fill="#38BDF8" fill-opacity="0.06">
+    <circle cx="40" cy="40" r="1.5" /><circle cx="140" cy="40" r="1.5" /><circle cx="780" cy="40" r="1.5" /><circle cx="880" cy="40" r="1.5" />
+    <circle cx="40" cy="400" r="1.5" /><circle cx="140" cy="400" r="1.5" /><circle cx="780" cy="400" r="1.5" /><circle cx="880" cy="400" r="1.5" />
+    <circle cx="460" cy="40" r="1.5" /><circle cx="460" cy="400" r="1.5" />
+  </g>
+
+  <!-- Ambient Center Glow -->
+  <circle cx="460" cy="220" r="130" fill="url(#centerGlow)">
+    <animate attributeName="r" values="115;140;115" dur="4.5s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- ================= TRUNK CONNECTIONS (ROOT -> CATEGORIES) ================= -->
+  <!-- Base Tracks -->
+  <g stroke-width="1.8" stroke-linecap="round" fill="none">
+    <!-- Left -->
+    <path d="M391,208 C372,208 372,82 354,82" stroke="#1E3A5F" />
+    <path d="M391,220 L354,220" stroke="#1E3A5F" />
+    <path d="M391,232 C372,232 372,358 354,358" stroke="#1E3A5F" />
+    <!-- Right -->
+    <path d="M529,208 C548,208 548,82 566,82" stroke="#1E3A5F" />
+    <path d="M529,220 L566,220" stroke="#1E3A5F" />
+    <path d="M529,232 C548,232 548,358 566,358" stroke="#1E3A5F" />
+  </g>
+
+  <!-- Animated Dashed Flow Overlays -->
+  <g stroke-width="1.6" stroke-linecap="round" fill="none" stroke-opacity="0.75">
+    <path class="dash-flow" d="M391,208 C372,208 372,82 354,82" stroke="#38BDF8" />
+    <path class="dash-flow" d="M391,220 L354,220" stroke="#60A5FA" />
+    <path class="dash-flow" d="M391,232 C372,232 372,358 354,358" stroke="#2496ED" />
+
+    <path class="dash-flow" d="M529,208 C548,208 548,82 566,82" stroke="#818CF8" />
+    <path class="dash-flow" d="M529,220 L566,220" stroke="#4EAA25" />
+    <path class="dash-flow" d="M529,232 C548,232 548,358 566,358" stroke="#F46800" />
+  </g>
+
+  <!-- ================= LEAF CONNECTIONS (CATEGORIES -> TOOLS) ================= -->
+  <g stroke-width="1.4" fill="none" stroke-opacity="0.55">
+    <!-- Left 1: Cloud & IaC -->
+    <path d="M242,82 C224,82 224,58 206,58" stroke="#38BDF8" />
+    <path d="M242,82 C224,82 224,106 206,106" stroke="#A78BFA" />
+    <!-- Left 2: CI/CD & Git -->
+    <path d="M242,220 C224,220 224,172 206,172" stroke="#60A5FA" />
+    <path d="M242,220 L206,220" stroke="#38BDF8" />
+    <path d="M242,220 C224,220 224,268 206,268" stroke="#F97316" />
+    <!-- Left 3: Containers -->
+    <path d="M242,358 C224,358 224,334 206,334" stroke="#2496ED" />
+    <path d="M242,358 C224,358 224,382 206,382" stroke="#60A5FA" />
+
+    <!-- Right 1: DevSecOps -->
+    <path d="M678,82 C696,82 696,58 714,58" stroke="#4E9BCD" />
+    <path d="M678,82 C696,82 696,106 714,106" stroke="#818CF8" />
+    <!-- Right 2: OS & Scripting -->
+    <path d="M678,220 C696,220 696,172 714,172" stroke="#FCC624" />
+    <path d="M678,220 L714,220" stroke="#4EAA25" />
+    <path d="M678,220 C696,220 696,268 714,268" stroke="#60A5FA" />
+    <!-- Right 3: Monitoring -->
+    <path d="M678,358 C696,358 696,334 714,334" stroke="#E6522C" />
+    <path d="M678,358 C696,358 696,382 714,382" stroke="#F46800" />
+  </g>
+
+  <!-- Animated Signal Pulses Traveling Outward Along Trunks -->
+  <circle r="3.2" fill="#38BDF8">
+    <animateMotion dur="2.6s" repeatCount="indefinite" path="M391,208 C372,208 372,82 354,82" />
+  </circle>
+  <circle r="3.2" fill="#60A5FA">
+    <animateMotion dur="2.2s" begin="0.4s" repeatCount="indefinite" path="M391,220 L354,220" />
+  </circle>
+  <circle r="3.2" fill="#2496ED">
+    <animateMotion dur="2.8s" begin="0.8s" repeatCount="indefinite" path="M391,232 C372,232 372,358 354,358" />
+  </circle>
+  <circle r="3.2" fill="#818CF8">
+    <animateMotion dur="2.6s" begin="0.2s" repeatCount="indefinite" path="M529,208 C548,208 548,82 566,82" />
+  </circle>
+  <circle r="3.2" fill="#4ADE80">
+    <animateMotion dur="2.2s" begin="0.6s" repeatCount="indefinite" path="M529,220 L566,220" />
+  </circle>
+  <circle r="3.2" fill="#FB923C">
+    <animateMotion dur="2.8s" begin="1s" repeatCount="indefinite" path="M529,232 C548,232 548,358 566,358" />
+  </circle>
+
+  <!-- ================= CENTER ROOT NODE ================= -->
+  <rect x="383" y="183" width="154" height="74" rx="18" fill="none" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.2">
+    <animate attributeName="stroke-opacity" values="0.2;0.75;0.2" dur="2.6s" repeatCount="indefinite" />
+    <animate attributeName="rx" values="18;22;18" dur="2.6s" repeatCount="indefinite" />
+  </rect>
+  <rect x="391" y="191" width="138" height="58" rx="14" fill="url(#rootGrad)" stroke="#7DD3FC" stroke-width="1.2" />
+  <text x="460" y="216" text-anchor="middle" class="root-title">TECH STACK</text>
+  <text x="460" y="233" text-anchor="middle" class="root-sub">DEVOPS • CLOUD</text>
+
+  <!-- ================= CATEGORY NODES ================= -->
+  <!-- Left 1: Cloud & IaC -->
+  <g transform="translate(242, 66)">
+    <rect width="112" height="32" rx="16" fill="#0F1D32" stroke="#0078D4" stroke-width="1.2" />
+    <circle cx="15" cy="16" r="3.2" fill="#38BDF8"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" /></circle>
+    <text x="61" y="20" text-anchor="middle" class="cat-text">CLOUD &amp; IaC</text>
+  </g>
+  <!-- Left 2: CI/CD & Git -->
+  <g transform="translate(242, 204)">
+    <rect width="112" height="32" rx="16" fill="#0F1D32" stroke="#2088FF" stroke-width="1.2" />
+    <circle cx="15" cy="16" r="3.2" fill="#60A5FA"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.4s" repeatCount="indefinite" /></circle>
+    <text x="61" y="20" text-anchor="middle" class="cat-text">CI/CD &amp; GIT</text>
+  </g>
+  <!-- Left 3: Containers -->
+  <g transform="translate(242, 342)">
+    <rect width="112" height="32" rx="16" fill="#0F1D32" stroke="#2496ED" stroke-width="1.2" />
+    <circle cx="15" cy="16" r="3.2" fill="#38BDF8"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.8s" repeatCount="indefinite" /></circle>
+    <text x="61" y="20" text-anchor="middle" class="cat-text">CONTAINERS</text>
+  </g>
+
+  <!-- Right 1: DevSecOps -->
+  <g transform="translate(566, 66)">
+    <rect width="112" height="32" rx="16" fill="#171631" stroke="#818CF8" stroke-width="1.2" />
+    <circle cx="97" cy="16" r="3.2" fill="#A5B4FC"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.2s" repeatCount="indefinite" /></circle>
+    <text x="51" y="20" text-anchor="middle" class="cat-text">DEVSECOPS</text>
+  </g>
+  <!-- Right 2: OS & Scripting -->
+  <g transform="translate(566, 204)">
+    <rect width="112" height="32" rx="16" fill="#10221C" stroke="#4EAA25" stroke-width="1.2" />
+    <circle cx="97" cy="16" r="3.2" fill="#86EFAC"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.6s" repeatCount="indefinite" /></circle>
+    <text x="51" y="20" text-anchor="middle" class="cat-text">OS &amp; SCRIPT</text>
+  </g>
+  <!-- Right 3: Monitoring -->
+  <g transform="translate(566, 342)">
+    <rect width="112" height="32" rx="16" fill="#251610" stroke="#F46800" stroke-width="1.2" />
+    <circle cx="97" cy="16" r="3.2" fill="#FDBA74"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="1s" repeatCount="indefinite" /></circle>
+    <text x="51" y="20" text-anchor="middle" class="cat-text">MONITORING</text>
+  </g>
+
+  <!-- ================= LEFT LEAF TOOL NODES (x=36, w=170, h=38) ================= -->
+
+  <!-- Microsoft Azure -->
+  <g transform="translate(36, 39)">
+    <rect width="170" height="38" rx="10" fill="#111827" stroke="#0078D4" stroke-opacity="0.65" stroke-width="1" />
+    <g transform="translate(12, 8)">
+      <path d="M12.5,2 L4,18 L9,18 L13.8,9 L11.5,14 L18.5,18 L20,18 Z" fill="#0078D4" />
+      <path d="M12.5,2 L7.5,11.5 L12.2,11.5 L16,18 L20,18 Z" fill="#38BDF8" fill-opacity="0.7" />
+    </g>
+    <text x="44" y="23.5" class="tool-text">Microsoft Azure</text>
+  </g>
+
+  <!-- Terraform -->
+  <g transform="translate(36, 87)">
+    <rect width="170" height="38" rx="10" fill="#111827" stroke="#844FBA" stroke-opacity="0.7" stroke-width="1" />
+    <g transform="translate(12, 8)">
+      <polygon points="8,1 13.5,4.2 13.5,10.5 8,7.3" fill="#844FBA" />
+      <polygon points="14.5,4.7 20,7.9 20,14.2 14.5,11" fill="#A78BFA" />
+      <polygon points="8,8.5 13.5,11.7 13.5,18 8,14.8" fill="#844FBA" />
+      <polygon points="1.5,4.7 7,7.9 7,14.2 1.5,11" fill="#7C3AED" />
+    </g>
+    <text x="44" y="23.5" class="tool-text">Terraform</text>
+  </g>
+
+  <!-- GitHub Actions -->
+  <g transform="translate(36, 153)">
+    <rect width="170" height="38" rx="10" fill="#111827" stroke="#2088FF" stroke-opacity="0.7" stroke-width="1" />
+    <g transform="translate(12, 8)">
+      <circle cx="9.5" cy="11" r="7.5" fill="none" stroke="#38BDF8" stroke-width="1.8" />
+      <polygon points="8,7.8 13,11 8,14.2" fill="#2088FF" />
+      <circle cx="19" cy="5" r="2.1" fill="#60A5FA" />
+      <circle cx="19" cy="17" r="2.1" fill="#38BDF8" />
+    </g>
+    <text x="44" y="23.5" class="tool-text">GitHub Actions</text>
+  </g>
+
+  <!-- Azure DevOps -->
+  <g transform="translate(36, 201)">
+    <rect width="170" height="38" rx="10" fill="#111827" stroke="#0078D7" stroke-opacity="0.7" stroke-width="1" />
+    <g transform="translate(12, 8)">
+      <path d="M18.5,5.5 L11.5,2 L11.5,5.2 L5.2,7.2 L2,11.2 L2,16.2 L5.2,17.5 L5.2,10.5 L11.5,8.5 L11.5,19.5 L18.5,16.8 Z" fill="#0078D7" />
+      <polygon points="11.5,5.2 15,6.8 15,15.2 11.5,19.5" fill="#38BDF8" fill-opacity="0.55" />
+    </g>
+    <text x="44" y="23.5" class="tool-text">Azure DevOps</text>
+  </g>
+
+  <!-- Git & GitHub -->
+  <g transform="translate(36, 249)">
+    <rect width="170" height="38" rx="10" fill="#111827" stroke="#F05032" stroke-opacity="0.65" stroke-width="1" />
+    <g transform="translate(12, 8)">
+      <line x1="6.5" y1="6" x2="6.5" y2="16" stroke="#F97316" stroke-width="2" />
+      <path d="M6.5,10 C12,10 15.5,9.5 15.5,6" fill="none" stroke="#F97316" stroke-width="2" />
+      <circle cx="6.5" cy="5.5" r="2.6" fill="#F05032" />
+      <circle cx="6.5" cy="16.5" r="2.6" fill="#F05032" />
+      <circle cx="15.5" cy="5.5" r="2.6" fill="#E2E8F0" />
+    </g>
+    <text x="44" y="23.5" class="tool-text">Git &amp; GitHub</text>
+  </g>
+
+  <!-- Docker -->
+  <g transform="translate(36, 315)">
+    <rect width="170" height="38" rx="10" fill="#111827" stroke="#2496ED" stroke-opacity="0.7" stroke-width="1" />
+    <g transform="translate(12, 8)">
+      <rect x="3" y="8" width="3.5" height="3" rx="0.5" fill="#38BDF8" />
+      <rect x="7.3" y="8" width="3.5" height="3" rx="0.5" fill="#2496ED" />
+      <rect x="11.6" y="8" width="3.5" height="3" rx="0.5" fill="#38BDF8" />
+      <rect x="7.3" y="4.2" width="3.5" height="3" rx="0.5" fill="#2496ED" />
+      <rect x="11.6" y="4.2" width="3.5" height="3" rx="0.5" fill="#2496ED" />
+      <path d="M1.5,12.2 L16.8,12.2 C17.5,10.5 19,10.5 20,11.2 C19.5,13 18.2,13.8 16.6,14 C15.2,17.2 12,18.6 8.2,18.6 C3.8,18.6 1.5,16.2 1.5,12.2 Z" fill="#2496ED" />
+    </g>
+    <text x="44" y="23.5" class="tool-text">Docker</text>
+  </g>
+
+  <!-- Kubernetes -->
+  <g transform="translate(36, 363)">
+    <rect width="170" height="38" rx="10" fill="#111827" stroke="#326CE5" stroke-opacity="0.75" stroke-width="1" />
+    <g transform="translate(12, 8)">
+      <polygon points="11,1.8 18.5,5.5 20,13.5 15,19.5 7,19.5 2,13.5 3.5,5.5" fill="#326CE5" />
+      <circle cx="11" cy="11" r="4.2" fill="none" stroke="#FFFFFF" stroke-width="1.4" />
+      <line x1="11" y1="4.8" x2="11" y2="17.2" stroke="#FFFFFF" stroke-width="1.2" />
+      <line x1="5.5" y1="7.8" x2="16.5" y2="14.2" stroke="#FFFFFF" stroke-width="1.2" />
+      <line x1="16.5" y1="7.8" x2="5.5" y2="14.2" stroke="#FFFFFF" stroke-width="1.2" />
+      <circle cx="11" cy="11" r="1.5" fill="#326CE5" />
+    </g>
+    <text x="44" y="23.5" class="tool-text">Kubernetes</text>
+  </g>
+
+  <!-- ================= RIGHT LEAF TOOL NODES (x=714, w=170, h=38) ================= -->
+
+  <!-- SonarQube -->
+  <g transform="translate(714, 39)">
+    <rect width="170" height="38" rx="10" fill="#111827" stroke="#4E9BCD" stroke-opacity="0.7" stroke-width="1" />
+    <g transform="translate(12, 8)">
+      <path d="M2,17 C9,17 15,11 15,4" fill="none" stroke="#4E9BCD" stroke-width="2" stroke-linecap="round" />
+      <path d="M2,13 C6.8,13 11,8.8 11,4" fill="none" stroke="#7DD3FC" stroke-width="1.8" stroke-linecap="round" />
+      <path d="M2,9 C4.8,9 7,6.8 7,4" fill="none" stroke="#BAE6FD" stroke-width="1.6" stroke-linecap="round" />
+      <path d="M12,18 C16,18 19.5,14.5 19.5,10" fill="none" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.6" />
+    </g>
+    <text x="44" y="23.5" class="tool-text">SonarQube</text>
+  </g>
+
+  <!-- Trivy -->
+  <g transform="translate(714, 87)">
+    <rect width="170" height="38" rx="10" fill="#111827" stroke="#818CF8" stroke-opacity="0.7" stroke-width="1" />
+    <g transform="translate(12, 8)">
+      <path d="M11,2 L19,5.5 L19,11.5 C19,15.8 15.5,18.8 11,20.2 C6.5,18.8 3,15.8 3,11.5 L3,5.5 Z" fill="#312E81" stroke="#818CF8" stroke-width="1.4" />
+      <polyline points="7.5,11.2 10.2,13.8 14.8,8.5" fill="none" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <text x="44" y="23.5" class="tool-text">Trivy</text>
+  </g>
+
+  <!-- Linux -->
+  <g transform="translate(714, 153)">
+    <rect width="170" height="38" rx="10" fill="#111827" stroke="#FCC624" stroke-opacity="0.65" stroke-width="1" />
+    <g transform="translate(12, 8)">
+      <ellipse cx="11" cy="12" rx="6.2" ry="7.2" fill="#E2E8F0" />
+      <ellipse cx="11" cy="6.2" rx="4.2" ry="4" fill="#1E293B" />
+      <circle cx="9.6" cy="5.8" r="1" fill="#FFFFFF" />
+      <circle cx="12.4" cy="5.8" r="1" fill="#FFFFFF" />
+      <polygon points="9.2,7.6 12.8,7.6 11,9.6" fill="#FCC624" />
+      <ellipse cx="8" cy="18.6" rx="2.6" ry="1.4" fill="#FCC624" />
+      <ellipse cx="14" cy="18.6" rx="2.6" ry="1.4" fill="#FCC624" />
+    </g>
+    <text x="44" y="23.5" class="tool-text">Linux</text>
+  </g>
+
+  <!-- Bash -->
+  <g transform="translate(714, 201)">
+    <rect width="170" height="38" rx="10" fill="#111827" stroke="#4EAA25" stroke-opacity="0.7" stroke-width="1" />
+    <g transform="translate(12, 8)">
+      <rect x="1.5" y="3" width="19" height="16" rx="3.5" fill="#1E293B" stroke="#4EAA25" stroke-width="1.5" />
+      <polyline points="6,8.2 9.8,11 6,13.8" fill="none" stroke="#86EFAC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      <line x1="11.5" y1="14" x2="15.8" y2="14" stroke="#4EAA25" stroke-width="1.8" stroke-linecap="round" />
+    </g>
+    <text x="44" y="23.5" class="tool-text">Bash</text>
+  </g>
+
+  <!-- Python -->
+  <g transform="translate(714, 249)">
+    <rect width="170" height="38" rx="10" fill="#111827" stroke="#3776AB" stroke-opacity="0.7" stroke-width="1" />
+    <g transform="translate(12, 8)">
+      <path d="M10.8,2.5 C7.2,2.5 7.4,4.2 7.4,4.2 L7.4,6.4 L11.2,6.4 L11.2,7.2 L5.8,7.2 C5.8,7.2 3,6.9 3,10.8 C3,14.7 5.5,14.5 5.5,14.5 L7,14.5 L7,12.2 C7,12.2 6.9,9.8 9.4,9.8 L13,9.8 C13,9.8 15,9.8 15,7.8 L15,4.6 C15,4.6 15.3,2.5 10.8,2.5 Z" fill="#3776AB" />
+      <path d="M11.2,19.5 C14.8,19.5 14.6,17.8 14.6,17.8 L14.6,15.6 L10.8,15.6 L10.8,14.8 L16.2,14.8 C16.2,14.8 19,15.1 19,11.2 C19,7.3 16.5,7.5 16.5,7.5 L15,7.5 L15,9.8 C15,9.8 15.1,12.2 12.6,12.2 L9,12.2 C9,12.2 7,12.2 7,14.2 L7,17.4 C7,17.4 6.7,19.5 11.2,19.5 Z" fill="#FFD43B" />
+      <circle cx="9.2" cy="4.8" r="0.9" fill="#FFFFFF" />
+      <circle cx="12.8" cy="17.2" r="0.9" fill="#0F172A" />
+    </g>
+    <text x="44" y="23.5" class="tool-text">Python</text>
+  </g>
+
+  <!-- Prometheus -->
+  <g transform="translate(714, 315)">
+    <rect width="170" height="38" rx="10" fill="#111827" stroke="#E6522C" stroke-opacity="0.7" stroke-width="1" />
+    <g transform="translate(12, 8)">
+      <circle cx="11" cy="11" r="8.2" fill="none" stroke="#E6522C" stroke-width="1.8" />
+      <path d="M11,4.8 C13.2,7.2 14.2,9 14.2,11 C14.2,12.8 12.8,14 11,14 C9.2,14 7.8,12.8 7.8,11 C7.8,9 8.8,7.2 11,4.8 Z" fill="#FB923C" />
+      <rect x="7" y="15" width="8" height="1.8" rx="0.9" fill="#E6522C" />
+    </g>
+    <text x="44" y="23.5" class="tool-text">Prometheus</text>
+  </g>
+
+  <!-- Grafana -->
+  <g transform="translate(714, 363)">
+    <rect width="170" height="38" rx="10" fill="#111827" stroke="#F46800" stroke-opacity="0.7" stroke-width="1" />
+    <g transform="translate(12, 8)">
+      <path d="M17.5,11 C17.5,14.8 14.5,17.8 10.8,17.8 C6.8,17.8 3.8,14.6 3.8,10.6 C3.8,6.2 7.5,3 11.8,3.2 C15.5,3.4 18.2,6.2 18.2,9.8" fill="none" stroke="#F46800" stroke-width="2" stroke-linecap="round" />
+      <path d="M14.5,11 C14.5,13 12.8,14.6 10.8,14.6 C8.6,14.6 7,12.8 7,10.6 C7,8.2 9,6.6 11.2,6.8" fill="none" stroke="#FDBA74" stroke-width="1.8" stroke-linecap="round" />
+      <circle cx="11" cy="10.8" r="1.8" fill="#F46800" />
+    </g>
+    <text x="44" y="23.5" class="tool-text">Grafana</text>
+  </g>
+</svg>
+

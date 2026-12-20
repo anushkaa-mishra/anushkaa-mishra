@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 268" width="920" height="268" fill="none">
+  <defs>
+    <linearGradient id="bgCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1424" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+    <linearGradient id="shimmerBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0078D4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0078D4" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 14.5px;
+        font-weight: 700;
+        fill: #F8FAFC;
+      }
+      .desc {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 12px;
+        font-weight: 400;
+        fill: #94A3B8;
+      }
+      .badge {
+        font-family: "JetBrains Mono", Consolas, monospace;
+        font-size: 9.5px;
+        font-weight: 600;
+      }
+    </style>
+  </defs>
+
+  <!-- Card 1: Cloud Architecture -->
+  <g transform="translate(20, 12)">
+    <rect width="280" height="114" rx="14" fill="url(#bgCard)" stroke="#1E3A5F" stroke-width="1.2" />
+    <rect x="20" y="0" width="90" height="2" rx="1" fill="url(#shimmerBlue)">
+      <animate attributeName="x" values="20;170;20" dur="4s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="18" width="36" height="36" rx="10" fill="#0A2540" stroke="#0078D4" stroke-opacity="0.7" />
+    <path d="M27,41 C24.8,41 23,39.4 23,37.2 C23,35.4 24.3,33.9 26,33.6 C26.6,30.9 29,29 31.8,29 C35.1,29 37.8,31.7 37.8,35 C39.6,35.2 41,36.6 41,38.4 C41,39.8 39.8,41 38.2,41 Z" fill="#38BDF8">
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-1.8;0,0" dur="3.2s" repeatCount="indefinite" />
+    </path>
+    <text x="66" y="34" class="title">Cloud Architecture</text>
+    <text x="66" y="49" class="badge" fill="#7DD3FC">MICROSOFT AZURE</text>
+    <text x="18" y="79" class="desc">VNets, subnets, NSGs, RBAC &amp;</text>
+    <text x="18" y="96" class="desc">scalable multi-env landing zones.</text>
+  </g>
+
+  <!-- Card 2: Infrastructure as Code -->
+  <g transform="translate(320, 12)">
+    <rect width="280" height="114" rx="14" fill="url(#bgCard)" stroke="#1E3A5F" stroke-width="1.2" />
+    <rect x="20" y="0" width="90" height="2" rx="1" fill="url(#shimmerBlue)">
+      <animate attributeName="x" values="20;170;20" dur="4s" begin="0.6s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="18" width="36" height="36" rx="10" fill="#1E1438" stroke="#844FBA" stroke-opacity="0.75" />
+    <g transform="translate(26, 26)">
+      <polygon points="7,0.5 12,3.4 12,9.2 7,6.3" fill="#A78BFA"><animate attributeName="opacity" values="1;0.45;1" dur="2.6s" repeatCount="indefinite" /></polygon>
+      <polygon points="13,4 18,6.9 18,12.7 13,9.8" fill="#844FBA" />
+      <polygon points="7,7.5 12,10.4 12,16.2 7,13.3" fill="#7C3AED" />
+      <polygon points="1,4 6,6.9 6,12.7 1,9.8" fill="#C4B5FD"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.6s" repeatCount="indefinite" /></polygon>
+    </g>
+    <text x="66" y="34" class="title">Infrastructure as Code</text>
+    <text x="66" y="49" class="badge" fill="#C4B5FD">TERRAFORM</text>
+    <text x="18" y="79" class="desc">Reusable modules, remote state</text>
+    <text x="18" y="96" class="desc">locking &amp; repeatable infra setups.</text>
+  </g>
+
+  <!-- Card 3: CI/CD Automation -->
+  <g transform="translate(620, 12)">
+    <rect width="280" height="114" rx="14" fill="url(#bgCard)" stroke="#1E3A5F" stroke-width="1.2" />
+    <rect x="20" y="0" width="90" height="2" rx="1" fill="url(#shimmerBlue)">
+      <animate attributeName="x" values="20;170;20" dur="4s" begin="1.2s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="18" width="36" height="36" rx="10" fill="#0B2240" stroke="#2088FF" stroke-opacity="0.75" />
+    <g transform="translate(26, 26)">
+      <circle cx="10" cy="10" r="7.5" fill="none" stroke="#60A5FA" stroke-width="1.8" stroke-dasharray="6 3">
+        <animateTransform attributeName="transform" type="rotate" from="0 10 10" to="360 10 10" dur="6s" repeatCount="indefinite" />
+      </circle>
+      <polygon points="8.5,6.8 13.5,10 8.5,13.2" fill="#38BDF8" />
+    </g>
+    <text x="66" y="34" class="title">CI/CD Automation</text>
+    <text x="66" y="49" class="badge" fill="#93C5FD">GH ACTIONS • AZURE DEVOPS</text>
+    <text x="18" y="79" class="desc">Automated build, test, approval</text>
+    <text x="18" y="96" class="desc">gates &amp; smooth deployments.</text>
+  </g>
+
+  <!-- Card 4: Containers & Kubernetes -->
+  <g transform="translate(20, 142)">
+    <rect width="280" height="114" rx="14" fill="url(#bgCard)" stroke="#1E3A5F" stroke-width="1.2" />
+    <rect x="20" y="0" width="90" height="2" rx="1" fill="url(#shimmerBlue)">
+      <animate attributeName="x" values="170;20;170" dur="4s" begin="0.3s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="18" width="36" height="36" rx="10" fill="#0B233D" stroke="#2496ED" stroke-opacity="0.75" />
+    <g transform="translate(26, 26)">
+      <polygon points="10,1 17.2,4.5 18.8,12.2 13.8,18.5 6.2,18.5 1.2,12.2 2.8,4.5" fill="none" stroke="#38BDF8" stroke-width="1.6">
+        <animateTransform attributeName="transform" type="rotate" from="0 10 10" to="360 10 10" dur="10s" repeatCount="indefinite" />
+      </polygon>
+      <circle cx="10" cy="10" r="3" fill="#2496ED" />
+    </g>
+    <text x="66" y="34" class="title">Containers &amp; K8s</text>
+    <text x="66" y="49" class="badge" fill="#7DD3FC">DOCKER • KUBERNETES</text>
+    <text x="18" y="79" class="desc">Minimal Dockerfiles, Services,</text>
+    <text x="18" y="96" class="desc">Ingress, ConfigMaps &amp; health probes.</text>
+  </g>
+
+  <!-- Card 5: DevSecOps & Security -->
+  <g transform="translate(320, 142)">
+    <rect width="280" height="114" rx="14" fill="url(#bgCard)" stroke="#1E3A5F" stroke-width="1.2" />
+    <rect x="20" y="0" width="90" height="2" rx="1" fill="url(#shimmerBlue)">
+      <animate attributeName="x" values="170;20;170" dur="4s" begin="0.9s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="18" width="36" height="36" rx="10" fill="#17163B" stroke="#818CF8" stroke-opacity="0.75" />
+    <g transform="translate(26, 26)">
+      <path d="M10,1.5 L17.5,4.8 L17.5,10.5 C17.5,14.8 14.2,17.8 10,19.2 C5.8,17.8 2.5,14.8 2.5,10.5 L2.5,4.8 Z" fill="none" stroke="#818CF8" stroke-width="1.7" />
+      <polyline points="6.8,10.2 9.2,12.8 13.6,7.8" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite" />
+      </polyline>
+    </g>
+    <text x="66" y="34" class="title">DevSecOps &amp; Security</text>
+    <text x="66" y="49" class="badge" fill="#A5B4FC">SONARQUBE • TRIVY</text>
+    <text x="18" y="79" class="desc">Shift-left code quality gates &amp;</text>
+    <text x="18" y="96" class="desc">automated container CVE scanning.</text>
+  </g>
+
+  <!-- Card 6: Monitoring & Scripting -->
+  <g transform="translate(620, 142)">
+    <rect width="280" height="114" rx="14" fill="url(#bgCard)" stroke="#1E3A5F" stroke-width="1.2" />
+    <rect x="20" y="0" width="90" height="2" rx="1" fill="url(#shimmerBlue)">
+      <animate attributeName="x" values="170;20;170" dur="4s" begin="1.5s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="18" width="36" height="36" rx="10" fill="#2A170E" stroke="#F46800" stroke-opacity="0.75" />
+    <g transform="translate(26, 26)">
+      <rect x="2" y="11" width="3.5" height="7" rx="1" fill="#FDBA74">
+        <animate attributeName="height" values="7;12;7" dur="2s" repeatCount="indefinite" />
+        <animate attributeName="y" values="11;6;11" dur="2s" repeatCount="indefinite" />
+      </rect>
+      <rect x="8.2" y="5" width="3.5" height="13" rx="1" fill="#F46800">
+        <animate attributeName="height" values="13;7;13" dur="2.3s" repeatCount="indefinite" />
+        <animate attributeName="y" values="5;11;5" dur="2.3s" repeatCount="indefinite" />
+      </rect>
+      <rect x="14.5" y="8" width="3.5" height="10" rx="1" fill="#E6522C">
+        <animate attributeName="height" values="10;15;10" dur="1.8s" repeatCount="indefinite" />
+        <animate attributeName="y" values="8;3;8" dur="1.8s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <text x="66" y="34" class="title">Monitoring &amp; Alerts</text>
+    <text x="66" y="49" class="badge" fill="#FDBA74">PROMETHEUS • GRAFANA</text>
+    <text x="18" y="79" class="desc">Metrics scraping, health dashboards,</text>
+    <text x="18" y="96" class="desc">alerts &amp; Linux / Bash / Python.</text>
+  </g>
+</svg>
