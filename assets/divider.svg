@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 10" width="1200" height="10" fill="none">
+  <defs>
+    <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0078D4" stop-opacity="0" />
+      <stop offset="40%" stop-color="#0078D4" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1" />
+      <stop offset="60%" stop-color="#0078D4" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0078D4" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="track">
+      <rect x="0" y="4" width="1200" height="2" rx="1" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="4" width="1200" height="2" rx="1" fill="#1E293B" />
+  <g clip-path="url(#track)">
+    <rect x="-320" y="4" width="320" height="2" rx="1" fill="url(#pulse)">
+      <animate attributeName="x" from="-320" to="1200" dur="3.6s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>
+

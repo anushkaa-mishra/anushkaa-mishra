@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617">
+        <animate attributeName="stop-color" values="#020617;#071326;#020617" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#0a192f" />
+      <stop offset="100%" stop-color="#005a9e">
+        <animate attributeName="stop-color" values="#005a9e;#0078D4;#005a9e" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="45%" stop-color="#E0F2FE" />
+      <stop offset="55%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+      <animate attributeName="x1" values="-100%;100%;-100%" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="0%;200%;0%" dur="7s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0078D4" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#0078D4" stop-opacity="0.35" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#0a192f" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.6" />
+    </linearGradient>
+
+    <linearGradient id="glowLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <clipPath id="roundClip">
+      <rect x="0" y="0" width="1200" height="230" rx="14" ry="14" />
+    </clipPath>
+
+    <style>
+      .name {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 50px;
+        font-weight: 800;
+        letter-spacing: 1px;
+        fill: url(#titleGrad);
+      }
+      .role {
+        font-family: "JetBrains Mono", "Fira Code", Consolas, "Courier New", monospace;
+        font-size: 18px;
+        font-weight: 500;
+        letter-spacing: 2.2px;
+        fill: #7DD3FC;
+      }
+      .pill-text {
+        font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 1.5px;
+        fill: #E0F2FE;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#roundClip)">
+    <!-- Animated Gradient Background -->
+    <rect width="1200" height="230" fill="url(#bg)" />
+
+    <!-- Subtle Ambient Orbs -->
+    <circle cx="220" cy="70" r="140" fill="url(#orb1)">
+      <animate attributeName="cx" values="200;270;200" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="980" cy="80" r="160" fill="url(#orb1)">
+      <animate attributeName="cx" values="980;910;980" dur="12s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Subtle Grid Lines -->
+    <g stroke="#38BDF8" stroke-opacity="0.06" stroke-width="1">
+      <line x1="0" y1="55" x2="1200" y2="55" />
+      <line x1="0" y1="115" x2="1200" y2="115" />
+      <line x1="0" y1="175" x2="1200" y2="175" />
+      <line x1="200" y1="0" x2="200" y2="230" />
+      <line x1="400" y1="0" x2="400" y2="230" />
+      <line x1="600" y1="0" x2="600" y2="230" />
+      <line x1="800" y1="0" x2="800" y2="230" />
+      <line x1="1000" y1="0" x2="1000" y2="230" />
+    </g>
+
+    <!-- Twinkling Stars / Particles -->
+    <g fill="#E0F2FE">
+      <circle cx="110" cy="42" r="2">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="3.1s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="290" cy="128" r="1.6">
+        <animate attributeName="opacity" values="0.1;0.9;0.1" dur="4.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="430" cy="36" r="1.8">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="2.7s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="770" cy="44" r="2">
+        <animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.8s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="920" cy="118" r="1.7">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="3.3s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1090" cy="48" r="2.2">
+        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="165" cy="142" r="1.4">
+        <animate attributeName="opacity" values="0.15;0.8;0.15" dur="3.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1035" cy="136" r="1.5">
+        <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.9s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Floating Animated Hexagons -->
+    <g stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.3" fill="none">
+      <polygon points="0,-12 10,-6 10,6 0,12 -10,6 -10,-6" transform="translate(130, 95)">
+        <animateTransform attributeName="transform" type="translate" values="130,105;130,78;130,105" dur="6s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.35;0.85;0.35" dur="6s" repeatCount="indefinite" />
+      </polygon>
+      <polygon points="0,-10 9,-5 9,5 0,10 -9,5 -9,-5" transform="translate(1070, 90)">
+        <animateTransform attributeName="transform" type="translate" values="1070,85;1070,112;1070,85" dur="7s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.3;0.8;0.3" dur="7s" repeatCount="indefinite" />
+      </polygon>
+    </g>
+
+    <!-- Back Sliding Wave -->
+    <g>
+      <path d="M0,178 C150,148 300,208 450,178 C600,148 750,208 900,178 C1050,148 1200,208 1350,178 C1500,148 1650,208 1800,178 C1950,148 2100,208 2250,178 C2325,163 2362,170 2400,178 L2400,235 L0,235 Z" fill="url(#waveGrad1)">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="14s" repeatCount="indefinite" />
+      </path>
+    </g>
+
+    <!-- Front Sliding Wave -->
+    <g>
+      <path d="M0,192 C180,218 360,164 540,192 C720,218 900,164 1080,192 C1260,218 1440,164 1620,192 C1800,218 1980,164 2160,192 C2280,210 2340,198 2400,192 L2400,235 L0,235 Z" fill="url(#waveGrad2)">
+        <animateTransform attributeName="transform" type="translate" from="-1080 0" to="0 0" dur="11s" repeatCount="indefinite" />
+      </path>
+    </g>
+
+    <!-- Animated Glowing Accent Underline -->
+    <rect x="430" y="138" width="340" height="2" rx="1" fill="#1E3A5F" fill-opacity="0.7" />
+    <rect x="430" y="138" width="120" height="2" rx="1" fill="url(#glowLine)">
+      <animate attributeName="x" values="400;680;400" dur="4s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Top Status Pill -->
+    <g transform="translate(508, 28)">
+      <rect width="184" height="24" rx="12" fill="#0F172A" fill-opacity="0.75" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1" />
+      <circle cx="16" cy="12" r="4" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite" />
+      </circle>
+      <text x="98" y="16" text-anchor="middle" class="pill-text">OPEN TO BUILD</text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="600" y="110" text-anchor="middle" class="name">Anushka Mishra</text>
+
+    <!-- Crisp Role Subtitle -->
+    <text x="600" y="166" text-anchor="middle" class="role">CLOUD &amp; DEVOPS ENGINEER</text>
+  </g>
+</svg>
+

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 95" width="1200" height="95" fill="none">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#005a9e" />
+      <stop offset="50%" stop-color="#0a192f" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <linearGradient id="fw1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#0078D4" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22" />
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect x="0" y="0" width="1200" height="95" rx="12" ry="12" />
+    </clipPath>
+    <style>
+      .tag {
+        font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: 3px;
+        fill: #BAE6FD;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#fclip)">
+    <rect width="1200" height="95" fill="url(#fbg)" />
+    <path d="M0,35 C200,5 400,65 600,35 C800,5 1000,65 1200,35 C1400,5 1600,65 1800,35 C2000,5 2200,65 2400,35 L2400,0 L0,0 Z" fill="#0D1117" fill-opacity="0.45">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="15s" repeatCount="indefinite" />
+    </path>
+    <path d="M0,55 C150,75 300,35 450,55 C600,75 750,35 900,55 C1050,75 1200,35 1350,55 C1500,75 1650,35 1800,55 C1950,75 2100,35 2250,55 L2400,55 L2400,95 L0,95 Z" fill="url(#fw1)">
+      <animateTransform attributeName="transform" type="translate" from="-900 0" to="0 0" dur="12s" repeatCount="indefinite" />
+    </path>
+    <text x="600" y="62" text-anchor="middle" class="tag">AUTOMATE  •  SECURE  •  OBSERVE</text>
+  </g>
+</svg>
